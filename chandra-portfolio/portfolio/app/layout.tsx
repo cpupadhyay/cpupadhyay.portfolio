@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s — Chandra Prakash Upadhyay",
   },
   description:
-    "Founder of Lychee AI, a live multi-model AI assistant I designed, built and launched. Former data analyst at Soroco. Product case studies on Claude, Groww, Zomato, Snapmint and more. Open to Associate PM roles.",
+    "Founder of Lychee AI, a live multi-model AI assistant, and Inside the GITA, a calm Bhagavad Gita reading app. Both designed, built and launched by me. Former data analyst at Soroco. Product case studies on Claude, Groww, Zomato, Snapmint and more. Open to Associate PM roles.",
   openGraph: {
     title: "Chandra Prakash Upadhyay — Product builder who ships",
     description:
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
   },
   keywords: [
-    "Associate Product Manager", "AI Product Builder", "Lychee AI", "Product Case Study",
+    "Associate Product Manager", "AI Product Builder", "Lychee AI", "Inside the GITA", "Product Case Study",
     "Chandra Prakash Upadhyay", "APM Portfolio", "Product Management India",
   ],
 };
@@ -38,6 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       "https://www.linkedin.com/in/cpupadhyay",
       "https://github.com/cpupadhyay",
       "https://getlychee-ai.online",
+      "https://insidethegita.com",
     ],
     knowsAbout: ["Product Analysis", "Funnel Analysis", "SQL", "User Behaviour Analysis", "KPI Tracking"],
   };

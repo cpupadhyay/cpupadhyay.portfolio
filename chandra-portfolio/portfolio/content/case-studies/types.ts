@@ -9,6 +9,8 @@ export type CaseStudyMeta = {
   nsm: string;
   stats: { value: string; label: string }[];
   summary: string;
+  /** Short line shown under the name of a live product. */
+  motto?: string;
   figmaUrl?: string;
   deckUrl?: string;
   pdfUrl?: string;

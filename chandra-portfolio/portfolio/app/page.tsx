@@ -3,11 +3,12 @@ import { caseStudies } from "@/content/case-studies";
 import CaseStudyCard from "@/components/CaseStudyCard";
 import Reveal from "@/components/Reveal";
 import LycheeMock from "@/components/LycheeMock";
+import GitaMock from "@/components/GitaMock";
 import { certifications } from "@/content/certifications";
 import { profile, timeline, skillGroups } from "@/content/profile";
 
 const proof = [
-  { value: "1", unit: "live", label: "AI product designed, built and launched: Lychee AI" },
+  { value: "2", unit: "live", label: "Live products: Lychee AI and Inside the GITA" },
   { value: "~300", unit: "", label: "Organic visitors to Lychee AI, no paid ads" },
   { value: "5", unit: "", label: "Product case studies: Claude, Groww, Zomato and more" },
   { value: "500K+", unit: "", label: "Data points analysed as a data analyst at Soroco" },
@@ -30,6 +31,12 @@ const shippingLog = [
   { when: "Next", what: "Hosted plans · web search · images", next: true },
 ];
 
+const gitaDecisions = [
+  { what: "Paywall after verse 2.47", why: "Readers reach a core teaching before they are asked to pay." },
+  { what: "No account to read", why: "Removes friction before the very first verse." },
+  { what: "PPP-based regional pricing", why: "₹199 lifetime in India; every market priced for what its readers can afford." },
+];
+
 const principles = [
   {
     n: "01",
@@ -50,6 +57,7 @@ const principles = [
 
 export default function HomePage() {
   const lychee = caseStudies.find((c) => c.slug === "lychee-ai")!;
+  const gita = caseStudies.find((c) => c.slug === "inside-the-gita")!;
   const studies = caseStudies.filter((c) => !c.live);
 
   return (
@@ -102,8 +110,12 @@ export default function HomePage() {
               <Link href="/projects/lychee-ai" className="font-semibold text-ink underline decoration-lychee/50 underline-offset-4 hover:decoration-lychee">
                 Lychee AI
               </Link>
-              , a live AI assistant where frontier models debate to give one answer you can trust. Before that, I
-              turned 500K+ data points into product decisions at Soroco.
+              , a live AI assistant where frontier models debate to give one answer you can trust, and{" "}
+              <Link href="/projects/inside-the-gita" className="font-semibold text-ink underline decoration-[#E8913A]/50 underline-offset-4 hover:decoration-[#E8913A]">
+                Inside the GITA
+              </Link>
+              , a calm way to read the Bhagavad Gita. Before that, I turned 500K+ data points into product decisions at
+              Soroco.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-3">
@@ -266,6 +278,58 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ───────────────── Inside the GITA ───────────────── */}
+      <section className="mx-auto max-w-shell px-5 pb-24" aria-labelledby="gita">
+        <div className="rounded-[2rem] border border-[#E8913A]/25 bg-[linear-gradient(160deg,#1A1626_0%,#120F18_55%,#07090E_100%)] p-6 sm:p-10 lg:p-14">
+          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[1fr_0.8fr] lg:gap-14">
+            <Reveal className="min-w-0">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-live/10 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-live">
+                  <span className="h-1.5 w-1.5 animate-pulseDot rounded-full bg-live" /> Live product
+                </span>
+                <span className="rounded-full border border-line px-2.5 py-1 text-[11px] font-medium text-body">
+                  {gita.role} · {gita.date}
+                </span>
+              </div>
+              <h2 id="gita" className="mt-6 text-5xl font-bold tracking-[-0.04em] text-ink sm:text-6xl">
+                Inside the GITA
+              </h2>
+              <p className="mt-2 font-serif text-2xl italic text-[#F0A75E] sm:text-3xl">The Bhagavad Gita, made calm to read.</p>
+              <p className="mt-6 max-w-lg text-base leading-relaxed text-body">
+                Many Gita apps bury the text under ads, sign-up walls and Sanskrit-first layouts. Inside the GITA shows{" "}
+                <strong className="font-semibold text-ink">one verse at a time</strong> in English or Hindi, with the
+                Sanskrit and pronunciation <strong className="font-semibold text-ink">on tap</strong>. I took it from idea
+                to a live, paid product as a solo founder.
+              </p>
+
+              <div className="mt-8">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">Decisions I made, and why</p>
+                <ul className="mt-3 divide-y divide-line rounded-2xl border border-line bg-surface/60">
+                  {gitaDecisions.map((d) => (
+                    <li key={d.what} className="px-4 py-3.5">
+                      <p className="text-sm font-semibold text-ink">{d.what}</p>
+                      <p className="mt-0.5 text-[13px] text-muted">{d.why}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href={profile.gita} target="_blank" rel="noreferrer" className="btn-primary !bg-[#E8913A] !text-[#1A1626] hover:!bg-[#F0A75E]">
+                  Read it free <span aria-hidden="true">↗</span>
+                </a>
+                <Link href="/projects/inside-the-gita" className="btn-ghost">
+                  Read the product story →
+                </Link>
+              </div>
+            </Reveal>
+            <Reveal delay={0.12} className="min-w-0">
+              <GitaMock />
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
       {/* ───────────────── How I work ───────────────── */}
       <section className="mx-auto max-w-shell px-5 pb-24" aria-labelledby="approach">
         <Reveal>
@@ -323,7 +387,7 @@ export default function HomePage() {
               <p className="eyebrow">Experience</p>
               <h2 id="experience" className="section-title">From data to decisions to a shipped product</h2>
               <p className="mt-4 max-w-sm text-base text-muted">
-                Data analyst first, then product case studies, now building my own AI product.
+                Data analyst first, then product case studies, now building my own products.
               </p>
               <Link href="/experience" className="btn-ghost mt-8">
                 Full experience →

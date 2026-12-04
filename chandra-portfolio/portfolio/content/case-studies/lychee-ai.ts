@@ -8,6 +8,7 @@ export const lycheeAI: CaseStudy = {
   role: "Founder & Product Builder",
   date: "Mar 2026 – Present",
   tags: ["Live product", "AI", "0→1", "Founder"],
+  motto: "Many minds, one answer.",
   nsm: "Weekly Active Queries (WAQ)",
   stats: [
     { value: "Live", label: "Shipped web app at getlychee-ai.online" },
