@@ -3,12 +3,13 @@ import { caseStudies } from "@/content/case-studies";
 import CaseStudyCard from "@/components/CaseStudyCard";
 import Reveal from "@/components/Reveal";
 import LycheeMock from "@/components/LycheeMock";
+import GitaMock from "@/components/GitaMock";
 import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Lychee AI, a live AI product I built and launched, plus product case studies on Claude, Groww, Zomato, Snapmint and DreamJob.",
+    "Lychee AI and Inside the GITA, two live products I built and launched, plus product case studies on Claude, Groww, Zomato, Snapmint and DreamJob.",
 };
 
 export default function ProjectsPage() {
@@ -20,7 +21,7 @@ export default function ProjectsPage() {
         <p className="eyebrow">Work</p>
         <h1 className="mt-3 text-4xl font-bold tracking-[-0.04em] sm:text-6xl">Projects</h1>
         <p className="mt-4 max-w-2xl text-lg text-muted">
-          One product I&apos;m building and shipping, and five case studies on products I use: the research, the
+          Two live products I&apos;m building and shipping, and five case studies on products I use: the research, the
           prioritisation, the metrics, and the trade-offs behind every decision.
         </p>
       </Reveal>
@@ -44,7 +45,7 @@ export default function ProjectsPage() {
               <h3 className="mt-6 text-4xl font-bold tracking-[-0.04em] text-ink transition-colors group-hover:text-lychee-dim">
                 {cs.company}
               </h3>
-              <p className="mt-1 font-serif text-2xl italic text-lychee-dim">Many minds, one answer.</p>
+              {cs.motto && <p className="mt-1 font-serif text-2xl italic text-lychee-dim">{cs.motto}</p>}
               <p className="mt-5 max-w-lg text-[15px] leading-relaxed text-body">{cs.summary}</p>
               <dl className="mt-6 grid max-w-lg grid-cols-3 gap-3">
                 {cs.stats.map((s) => (
@@ -56,7 +57,7 @@ export default function ProjectsPage() {
               </dl>
               <p className="mt-7 text-sm font-semibold text-accent">Read the product story →</p>
             </div>
-            <LycheeMock />
+            {cs.slug === "lychee-ai" ? <LycheeMock /> : <GitaMock />}
           </Link>
         </Reveal>
       ))}

@@ -6,7 +6,7 @@ import { profile } from "@/content/profile";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Chandra Prakash Upadhyay: founder of Lychee AI, former data analyst at Soroco, aiming for Associate PM roles.",
+    "Chandra Prakash Upadhyay: founder of Lychee AI and Inside the GITA, former data analyst at Soroco, aiming for Associate PM roles.",
 };
 
 export default function AboutPage() {
@@ -23,7 +23,7 @@ export default function AboutPage() {
             </div>
             <dl className="mt-8 space-y-3 text-sm">
               {[
-                ["Now", "Founder, Lychee AI"],
+                ["Now", "Founder, Lychee AI & Inside the GITA"],
                 ["Before", "Data Analyst Intern, Soroco"],
                 ["Education", "B.Tech CSE, SRMU Lucknow"],
                 ["Based in", profile.location],
@@ -65,6 +65,13 @@ export default function AboutPage() {
               <Link href="/projects/lychee-ai">Lychee AI</Link> is now live: models debate each other, or a judge
               model picks the best answer, and you get one answer you can trust. I own everything from
               prioritisation to deployment, and I ship changes every week based on how people use it.
+            </p>
+            <h2>Why I built Inside the GITA</h2>
+            <p>
+              I wanted to read the Bhagavad Gita on my phone, and every app made it feel like scrolling a feed. So in
+              December 2026 I built <Link href="/projects/inside-the-gita">Inside the GITA</Link>: one verse per
+              screen, Sanskrit on tap, and depth only when you ask for it. I took it from idea to a live, paid product
+              on my own, from pricing to launch.
             </p>
             <h2>How I work</h2>
             <ul>

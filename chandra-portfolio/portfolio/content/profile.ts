@@ -1,12 +1,13 @@
 export const profile = {
   name: "Chandra Prakash Upadhyay",
-  headline: "Founder at Lychee AI · Building AI products",
+  headline: "Founder at Lychee AI & Inside the GITA · Building products people trust",
   location: "Bengaluru, India",
   email: "chandraprakashupadhyay2001@gmail.com",
   linkedin: "https://www.linkedin.com/in/cpupadhyay",
   github: "https://github.com/cpupadhyay",
   lychee: "https://getlychee-ai.online",
   site: "https://cpupadhyay-portfolio.vercel.app",
+  gita: "https://insidethegita.com",
   lookingFor: "APM & Product roles",
 };
 
@@ -22,6 +23,21 @@ export type TimelineItem = {
 
 /** Single source of truth for the home-page timeline and the /experience page. */
 export const timeline: TimelineItem[] = [
+  {
+    period: "Dec 2026 – Present",
+    title: "Founder & Product Builder",
+    org: "Inside the GITA",
+    current: true,
+    href: "/projects/inside-the-gita",
+    summary:
+      "Built and launched Inside the GITA, a calm, one-verse-at-a-time reading app for the Bhagavad Gita in English and Hindi, with the original Sanskrit.",
+    points: [
+      "Took it from idea to a live, paid product at insidethegita.com as a solo founder, owning discovery, UX, pricing, build and go-to-market.",
+      "Designed progressive disclosure: one verse per screen, Sanskrit and pronunciation on tap, and a Read more layer for depth.",
+      "Set freemium pricing with the paywall after verse 2.47, ₹79/month or ₹199 lifetime in India and PPP-based pricing elsewhere.",
+      "Shipped an installable, offline-ready PWA with SEO and security checks; Product Hunt launch on 9 Dec 2026, Google Play next.",
+    ],
+  },
   {
     period: "Mar 2026 – Present",
     title: "Founder & Product Builder",

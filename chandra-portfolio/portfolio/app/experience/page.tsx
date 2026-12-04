@@ -52,7 +52,7 @@ export default function ExperiencePage() {
               </ul>
               {item.href && (
                 <Link href={item.href} className="focus-ring mt-4 inline-block rounded text-sm font-semibold text-accent">
-                  {item.current ? "Read the Lychee AI story →" : "See the case studies →"}
+                  {item.current ? `Read the ${item.org} story →` : "See the case studies →"}
                 </Link>
               )}
             </li>
